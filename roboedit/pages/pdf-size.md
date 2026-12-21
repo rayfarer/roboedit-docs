@@ -1,17 +1,41 @@
 ---
-description: RoboEdit PDF size considerations
-icon: file-pdf
+description: RoboEdit PDF file size limits and how to compress or split large book scans without losing OCR accuracy.
 ---
 
-# PDF Size
+# PDF Size & Compression
 
-Scanned books are often provided in PDF format. Longer books result in large PDFs, that can sometimes be difficult to upload, download, or work with in general, especially in web browsers.
+Scanned books—especially archival editions or high-DPI scans—can easily grow into hundreds of megabytes. Very large PDFs slow down uploading, browser rendering, and mobile editing.
 
-**RoboEdit has a 50mb size limitation per book/manuscript.**
+**RoboEdit supports PDF uploads up to 50 MB per book.**
 
-_If you want to upload a PDF that is larger than 50mb, you have a couple of options:_
+{% hint style="tip" %}
+RoboEdit does **not** need ultra-high-resolution print scans (600+ DPI) to achieve accurate OCR. Clean 150–300 DPI grayscale or compressed scans produce virtually identical OCR accuracy while loading much faster on desktop, iPad, and mobile.
+{% endhint %}
 
-1. **Split your title into separate books.**
-   1. RoboEdit lets you add as many books as you want. If you are working on a War and Peace length book, for example, you could split the PDF into 4 separate books or volumes. This might make the project easier to work with.
-2. **Compress your PDF.**
-   1. RoboEdit offers a free [PDF Compression tool](https://roboedit.app/pdf-compressor). RoboEdit does not require ultra high-quality images to perform OCR; a human editor also might not require the absolute highest-quality PDF to make out the words and ensure they are digitized properly.
+---
+
+## If Your PDF Is Larger Than 50 MB
+
+You have two easy options:
+
+### 1. Compress Your PDF (Recommended)
+
+Use RoboEdit's free built-in **[PDF Compression tool](https://roboedit.app/pdf-compressor)**:
+
+1. Open [roboedit.app/pdf-compressor](https://roboedit.app/pdf-compressor).
+2. Upload your oversized PDF.
+3. Download the compressed copy and upload it to your RoboEdit Bookshelf.
+
+Compression dramatically shrinks file size while preserving crisp, legible text for both OCR and human proofreading.
+
+### 2. Split Very Long Titles into Volumes
+
+RoboEdit lets you store as many books as you want on your Bookshelf. For unusually long works (for example, an 800+ page historical novel or multi-part archival collection), splitting the PDF into **Volume 1 / Volume 2** (or by Part) keeps page navigation snappy and makes proofreading sessions easier to manage.
+
+---
+
+## Tips for Best OCR Results
+
+* **Avoid skewed or heavily cropped scans:** Make sure margins and bottom footnotes are visible inside the page frame.
+* **Two-column layouts:** If your PDF uses a two-column book or journal layout, enable **Two-Column Layout** in OCR Scanner settings (or in the Cloud Whole-Book Processing dialog) so RoboEdit reads columns in the right order.
+* **Running headers & page numbers:** Leave **Remove Page Header** enabled so repeated book/chapter headers and printed page numbers are stripped cleanly instead of interrupting paragraphs.
